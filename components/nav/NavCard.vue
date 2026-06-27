@@ -6,6 +6,11 @@
   >
     <!-- 图标 -->
     <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800/50 dark:to-gray-700/50 flex items-center justify-center mb-3 overflow-hidden relative">
+      <!-- 热门/新品标记 -->
+      <div v-if="item.isHot || item.isNew" class="absolute -top-1 -right-1 z-30 flex gap-0.5">
+        <span v-if="item.isHot" class="text-[10px] px-1.5 py-0.5 rounded-full bg-orange-500 text-white font-bold shadow-sm">🔥</span>
+        <span v-if="item.isNew" class="text-[10px] px-1.5 py-0.5 rounded-full bg-green-500 text-white font-bold shadow-sm">新</span>
+      </div>
       <!-- 兜底图标 - 卡片进入视口前和图片加载前始终显示 -->
       <div
         v-if="!shouldLoad || !iconLoaded"

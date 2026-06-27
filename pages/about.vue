@@ -21,34 +21,59 @@
         </p>
 
         <div class="border-t border-gray-200 dark:border-gray-700 pt-6 space-y-4">
+          <h2 class="text-xl font-bold text-gray-900 dark:text-white">关于本站</h2>
+          <p>星同导航（StarNav）是一个精选技术导航站，收录了 400+ 个高质量网站，覆盖前端、后端、AI、云平台、开发工具等 15+ 个分类。所有站点均经过人工筛选和审核，确保质量和可用性。</p>
+        </div>
+
+        <div class="border-t border-gray-200 dark:border-gray-700 pt-6 space-y-4">
           <h2 class="text-xl font-bold text-gray-900 dark:text-white">特色功能</h2>
           <ul class="space-y-3">
             <li class="flex items-start gap-3">
-              <span class="text-blue-500 mt-1">•</span>
-              <span>精选高质量网站导航，开发工具、AI 服务、云平台一站直达</span>
+              <span class="text-blue-500 mt-1">●</span>
+              <span>精选分类导航 — 400+ 站点，15+ 分类，覆盖主流技术栈</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="text-blue-500 mt-1">•</span>
-              <span>搜索与筛选</span>
+              <span class="text-blue-500 mt-1">●</span>
+              <span>快捷搜索 — 支持按名称/描述/标签搜索，一键直达</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="text-blue-500 mt-1">•</span>
-              <span>深色模式支持</span>
+              <span class="text-blue-500 mt-1">●</span>
+              <span>深色模式 — 护眼暗色主题，自动跟随系统</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="text-blue-500 mt-1">•</span>
-              <span>基于 Nuxt 4 构建</span>
+              <span class="text-blue-500 mt-1">●</span>
+              <span>热门/新品标记 — 🔥 热门推荐、✨ 新收录站点一目了然</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-blue-500 mt-1">●</span>
+              <span>PWA 支持 — 可安装到桌面，离线缓存，访问更流畅</span>
             </li>
           </ul>
         </div>
 
         <div class="border-t border-gray-200 dark:border-gray-700 pt-6 space-y-4">
-          <h2 class="text-xl font-bold text-gray-900 dark:text-white">联系方式</h2>
-          <p>欢迎联系交换友链。</p>
+          <h2 class="text-xl font-bold text-gray-900 dark:text-white">友链交换</h2>
+          <p>欢迎联系交换友链，要求：技术相关站点、内容优质、持续维护。</p>
+          <p>联系方式见下方。</p>
         </div>
 
         <div class="border-t border-gray-200 dark:border-gray-700 pt-6 space-y-4">
-          <h2 class="text-xl font-bold text-gray-900 dark:text-white">开源项目</h2>
+          <h2 class="text-xl font-bold text-gray-900 dark:text-white">联系方式</h2>
+          <p>如有建议、反馈或友链需求，欢迎通过以下方式联系：</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2">
+              <Icon icon="mdi:email" class="w-5 h-5 text-gray-400" />
+              <span>邮箱：wangkai233@qq.com</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <Icon icon="mdi:github" class="w-5 h-5 text-gray-400" />
+              <span>GitHub：<a href="https://github.com/wangkai000" target="_blank" class="text-blue-500 hover:underline">wangkai000</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="border-t border-gray-200 dark:border-gray-700 pt-6 space-y-4">
+          <h2 class="text-xl font-bold text-gray-900 dark:text-white">开源</h2>
           <p>本项目完全开源，欢迎 Star 和贡献代码。</p>
           <div class="flex flex-wrap gap-4">
             <a
