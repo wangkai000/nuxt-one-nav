@@ -104,6 +104,7 @@
 </template>
 
 <script setup lang="ts">
+import { Icon } from '@iconify/vue'
 const config = useRuntimeConfig().public.siteConfig
 
 useHead({
