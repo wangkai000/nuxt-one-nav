@@ -416,6 +416,13 @@ AIGC:
 - [NW.js](https://nwjs.io/) - NW.js 是基于 Chromium 和 Node.js 的跨平台桌面应用框架，直接调用 Node.js 模块，支持系统 API。 | icon: https://nwjs.io/favicon.ico | tags: 桌面应用, 跨平台, Chromium, Node.js
 - [pywebview](https://pywebview.flowrl.com/) - pywebview 是轻量级跨平台桌面应用框架，使用 Python 后端和 Web 前端构建原生 GUI 应用。 | icon: https://pywebview.flowrl.com/favicon.ico | tags: 桌面应用, Python, 跨平台, GUI
 - [Quasar](https://quasar.dev/) - Quasar 是基于 Vue.js 的跨平台框架，一套代码同时构建 SPA、PWA、桌面应用和移动端应用。 | icon: https://quasar.dev/favicon.ico | tags: 跨平台, Vue, 桌面应用, 移动应用
+- [Qt](https://www.qt.io/) - 跨平台 C++ 桌面应用框架，老牌 GUI 框架，被 KDE、WPS、VirtualBox、VLC 等知名软件广泛使用，支持 QML 声明式 UI 和原生高性能。 | icon: https://www.qt.io/favicon.ico | tags: 桌面应用, C++, 跨平台, GUI
+- [PyQt](https://www.riverbankcomputing.com/software/pyqt/) - Qt 框架的 Python 绑定，用 Python 编写跨平台桌面 GUI 应用，成熟稳定，社区资源丰富。 | icon: https://www.riverbankcomputing.com/favicon.ico | tags: 桌面应用, Python, Qt, GUI
+- [PySide6](https://www.qt.io/qt-for-python) - Qt 官方推出的 Python 绑定，与 PyQt 类似但由 Qt 公司维护，更完善的官方支持和文档。 | icon: https://www.qt.io/favicon.ico | tags: 桌面应用, Python, Qt, 官方
+- [NodeGUI](https://docs.nodegui.org/) - 基于 Qt 的 Node.js 跨平台桌面 GUI 框架，用 JavaScript/TypeScript 构建原生桌面应用。 | icon: https://docs.nodegui.org/favicon.ico | tags: 桌面应用, Node.js, Qt, JavaScript
+- [Proton Native](https://proton-native.js.org/) - 基于 React 语法的跨平台桌面 GUI 框架，用 React 组件风格编写原生桌面应用，类似 React Native 的桌面版。 | icon: https://proton-native.js.org/favicon.ico | tags: 桌面应用, React, 跨平台, JavaScript
+- [WinUI 3](https://learn.microsoft.com/zh-cn/windows/apps/winui/winui3/) - 微软官方 Windows 原生桌面 UI 框架，Windows App SDK 核心组件，支持 C# / C++，现代 Fluent Design 风格，Windows 11 的亲儿子。 | icon: https://learn.microsoft.com/favicon.ico | tags: 桌面应用, Windows, 微软, C#, C++
+- [Electrobun](https://github.com/blackboardsh/electrobun) - 基于 Bun + TypeScript 的新兴跨平台桌面应用框架，使用 CEF 渲染 WebView，比 Electron 更小更快，支持 Zig 原生绑定。 | icon: https://github.com/favicon.ico | tags: 桌面应用, Bun, TypeScript, 跨平台
 
 # 后端生态
 > id: backend | icon: fluent-emoji:control-knobs
@@ -543,6 +550,14 @@ AIGC:
 - [Hutool](https://hutool.cn/) - Java 工具类库，封装了文件、日期、加密、HTTP 等常用工具方法，大幅减少代码量。 | icon: https://hutool.cn/favicon.ico | tags: Java, 工具库
 - [Maven](https://maven.apache.org/) - Java 项目构建和依赖管理标准工具，POM 模型定义项目结构和依赖关系。 | icon: https://maven.apache.org/favicon.ico | tags: Java, 构建工具, 依赖管理
 - [Gradle](https://gradle.org/) - 现代化构建工具，基于 Groovy/Kotlin DSL，性能优异，Android 官方构建工具。 | icon: https://gradle.org/favicon.ico | tags: Java, 构建工具, DSL
+
+## MoonBit
+> id: backend-moonbit | icon: logos:rust
+
+- [MoonBit](https://www.moonbitlang.com/) - 面向云原生和边缘计算的现代化编程语言，由IDEA研究院张宏波团队开发，编译速度快、类型安全，支持多后端编译（WASM/JS/原生）。 | icon: https://www.moonbitlang.com/favicon.ico | tags: MoonBit, 编程语言, 云原生, WASM
+- [mocket](https://github.com/oboard/mocket) - MoonBit 生态的 Web 后端框架，支持路由和中间件，快速构建后端 API 服务。 | icon: https://github.com/favicon.ico | tags: MoonBit, Web框架, 后端, API
+- [Rabbit-TEA](https://github.com/Yoorkin/rabbit-tea) - 基于 Elm 架构的函数式 Web UI 框架，声明式界面开发，MoonBit 社区知名前端方案。 | icon: https://github.com/favicon.ico | tags: MoonBit, UI框架, 函数式, Web
+- [openseek](https://github.com/moonbitlang/openseek) - DeepSeek 驱动的 MoonBit 代码智能体，原生 AI 开发工具，支持端到端代码生成。 | icon: https://github.com/favicon.ico | tags: MoonBit, AI, 编码Agent, 开发工具
 
 # 实用工具
 > id: tools | icon: fluent-emoji:toolbox
