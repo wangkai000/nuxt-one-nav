@@ -16,7 +16,7 @@
   "include": [
     "**/*",
     ".nuxt/types/**/*"
-  ],
+, ".output"  ],
   "exclude": [
     "node_modules",
     ".nuxt",

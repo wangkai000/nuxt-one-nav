@@ -1,0 +1,16 @@
+diff --git a/dist/index.mjs b/dist/index.mjs
+index e3930b6826faf81e21afe27ccba225aa8300c16f..2703519cf045fd03e3903a5c014ddb04d8b6abc7 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs	
+@@ -155,6 +155,11 @@ class WalkerSync extends WalkerBase {
+ }
+ 
+ let cachedParseSync;
++try {
++  const m = await import("oxc-parser");
++  if (m && typeof m.parseSync === "function") cachedParseSync = m.parseSync;
++} catch {
++}
+ function resolveParseSync() {
+   if (cachedParseSync) return cachedParseSync;
+   const require = createRequire(import.meta.url);
