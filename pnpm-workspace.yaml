@@ -1,0 +1,2 @@
+patchedDependencies:
+  oxc-walker@1.0.0: patches/oxc-walker@1.0.0.patch
