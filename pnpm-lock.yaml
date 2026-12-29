@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 patchedDependencies:
-  oxc-walker@1.0.0:
+  oxc-walker:
     hash: 23f71f3835b1c77f8e76c8fae938fea6f987b37b436306347cdb4ee91c21cfe3
     path: patches/oxc-walker@1.0.0.patch
 
